@@ -5,7 +5,7 @@
   He ノ Him ONLY.
 
 —    “ Boom, headshot. “ .ᐟ.ᐟ
-⋮ ⌖ ┆ [straw](https://theredsniperirl.straw.page) [guns.lol](https://guns.lol/crazedgunmen)
+⋮ ⌖ ┆ [straw](https://micksgoingpostal.straw.page) [guns.lol](https://guns.lol/moviedude)
 
 
 <picture>
